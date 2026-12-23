@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FPPuck achievement badge: iron man. Rink at Night palette. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path android:fillColor="#0B1220" android:pathData="M24,1 A23,23 0 1,1 23.99,1 Z" />
+    <path android:fillColor="#FF7A30" android:pathData="M24,2 A22,22 0 1,1 23.99,2 Z" />
+    <path android:fillColor="#141C2E" android:pathData="M24,5 A19,19 0 1,1 23.99,5 Z" />
+    <path android:fillColor="#FF7A30" android:pathData="M24,10 C26,16 33,19 33,27 C33,32.5 29,37 24,37 C19,37 15,32.5 15,27 C15,22 18,19.5 19.5,16 C20.5,20 22,21 23,21 C22,17 22.5,13 24,10 Z" />
+    <path android:fillColor="#FFC940" android:pathData="M24,23 C25,26 28.5,27.5 28.5,31 C28.5,33.5 26.5,35.5 24,35.5 C21.5,35.5 19.5,33.5 19.5,31 C19.5,28 22.5,27 24,23 Z" />
+</vector>

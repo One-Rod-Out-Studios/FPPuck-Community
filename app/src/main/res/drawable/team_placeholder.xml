@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Neutral stand-in: the community edition ships no team marks. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#1B2A44" android:pathData="M24,2a22,22 0,1 0,0.01 0z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#5B7AA8" android:strokeWidth="2" android:pathData="M24,3a21,21 0,1 0,0.01 0z"/>
+    <path android:fillColor="#0B1220" android:pathData="M10,24a14,5 0,1 0,28 0a14,5 0,1 0,-28 0z"/>
+    <path android:fillColor="#0B1220" android:pathData="M10,24v4a14,5 0,0 0,28 0v-4z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#8FA9D1" android:strokeWidth="1" android:pathData="M10,24a14,5 0,1 0,28 0a14,5 0,1 0,-28 0z"/>
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FPPuck achievement badge: film room. Rink at Night palette. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path android:fillColor="#0B1220" android:pathData="M24,1 A23,23 0 1,1 23.99,1 Z" />
+    <path android:fillColor="#4FC3F7" android:pathData="M24,2 A22,22 0 1,1 23.99,2 Z" />
+    <path android:fillColor="#141C2E" android:pathData="M24,5 A19,19 0 1,1 23.99,5 Z" />
+    <path android:fillColor="#4FC3F7" android:pathData="M11,14 L37,14 L37,32 L11,32 Z" />
+    <path android:fillColor="#0B1220" android:pathData="M13,16 L35,16 L35,30 L13,30 Z" />
+    <path android:fillColor="#E8F1FF" android:pathData="M21,18.5 L29.5,23 L21,27.5 Z" />
+    <path android:fillColor="#4FC3F7" android:pathData="M19,34 L29,34 L29,36 L19,36 Z" />
+</vector>

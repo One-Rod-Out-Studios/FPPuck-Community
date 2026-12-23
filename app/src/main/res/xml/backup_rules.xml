@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Allow only existing app settings/legacy favorite preferences. Firebase Auth,
+     SDK installation/token state, account receipts and profiles are not backed up. -->
+<full-backup-content>
+        <include domain="sharedpref" path="fphl_preferences.xml" />
+        <include domain="sharedpref" path="fppuck_alert_choices.xml" />
+        <include domain="sharedpref" path="fppuck_notification_preferences.xml" />
+        <include domain="sharedpref" path="fppuck_favorite_players.xml" />
+        <include domain="sharedpref" path="fppuck_favorites.xml" />
+</full-backup-content>

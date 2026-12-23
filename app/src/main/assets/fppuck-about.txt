@@ -1,0 +1,41 @@
+FPPuck — The Unofficial App for FPHL Hockey
+
+FPPuck was built by hockey fans, for hockey fans.
+
+Our mission is simple: make following the Federal Prospects Hockey League easier, more accessible, and more enjoyable for everyone.
+
+We believe fans should have access to the information they care about without advertisements, subscriptions, paywalls, or locked features.
+
+FPPuck is completely free. And that's how we intend to keep it.
+
+Independent & Unofficial
+
+FPPuck is an independently developed application and is not officially affiliated with, endorsed by, or sponsored by the Federal Prospects Hockey League or its member teams.
+
+News articles are attributed to their original publishers, and video content is presented with appropriate source attribution.
+
+Built with AI, Guided by Humans
+
+FPPuck is developed by One Rod Out Studios, with extensive assistance from artificial intelligence.
+
+We believe AI should empower people to create, innovate, and bring their ideas to life.
+
+Human creativity and judgment guide the project. AI helps turn those ideas into working software.
+
+Supporting the Community
+
+Our goal is to support FPHL fans, teams, journalists, and content creators by making league information easier to discover and follow.
+
+Support Development
+
+FPPuck has no advertisements, subscriptions, or paid features.
+
+If you enjoy the app and would like to support its continued development, you can optionally buy the developer a coffee.
+
+[coffee-link]
+
+Contributions are entirely voluntary and do not unlock additional functionality or special access.
+
+Developed by One Rod Out Studios.
+
+Made for the fans. Always free.

@@ -1,0 +1,15 @@
+Community 1.0.0
+- Matches FPPuck 1.0 (build 20), with private keys, server addresses and team logos removed.
+- Rink at Night look: dark ice colors, rounded cards and Barlow Condensed headings, plus a menu icon for every page.
+- Award ribbons on a Navy-style rack, with silver and gold stars for repeat awards, and Season Veteran.
+- Achievements: unlock 10 badges on this device by following teams, opening games, reading news and more.
+- Team alerts, All puck drops reminders, and a warning when Android is blocking notifications. Alert sign-ups are confirmed and retried.
+- Update reminders when the account server reports a newer release.
+- Scheduled games are listed in date and time order, and goalies missing from some game details now appear.
+- Sign-in, alerts, news and update reminders need your own Firebase project and servers. See the README.
+
+Community 0.1.1
+- Fixed standings columns using provider headers.
+
+Community 0.1.0
+- Initial community source snapshot.

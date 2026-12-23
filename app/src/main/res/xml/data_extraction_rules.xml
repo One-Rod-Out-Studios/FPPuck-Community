@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keep account credentials/receipts and profiles out of backup and transfer.
+     Preserve the known appearance, alert and legacy preference files only. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="sharedpref" path="fphl_preferences.xml" />
+        <include domain="sharedpref" path="fppuck_alert_choices.xml" />
+        <include domain="sharedpref" path="fppuck_notification_preferences.xml" />
+        <include domain="sharedpref" path="fppuck_favorite_players.xml" />
+        <include domain="sharedpref" path="fppuck_favorites.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="sharedpref" path="fphl_preferences.xml" />
+        <include domain="sharedpref" path="fppuck_alert_choices.xml" />
+        <include domain="sharedpref" path="fppuck_notification_preferences.xml" />
+        <include domain="sharedpref" path="fppuck_favorite_players.xml" />
+        <include domain="sharedpref" path="fppuck_favorites.xml" />
+    </device-transfer>
+</data-extraction-rules>
